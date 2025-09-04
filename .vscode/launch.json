@@ -1,0 +1,63 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+          "name": "POC UAT",
+          "request": "launch",
+          "type": "al",
+          "environmentType": "OnPrem",
+          "server": "http://10.168.168.45:8080/POCUAT",
+          "serverInstance": "POCUAT",
+          "authentication": "UserPassword",
+          "startupObjectId": 22,
+          "startupObjectType": "Page",
+          "breakOnError": true,
+          "launchBrowser": true,
+          "enableLongRunningSqlStatements": true,
+          "enableSqlInformationDebugger": true,
+          "tenant": "default",
+          "port": 4087, // API Port 4088/POCUAT/
+          "schemaUpdateMode":"ForceSync"
+        },
+        {
+          "name": "POC LIVE",
+          "request": "launch",
+          "type": "al",
+          "environmentType": "OnPrem",
+          "server": "http://10.168.168.45:8080/POCLIVE",
+          "serverInstance": "BC240",
+          "port": 5049, // API Port 8048
+          "authentication": "UserPassword",
+          "startupObjectId": 22,
+          "startupObjectType": "Page",
+          "breakOnError": true,
+          "launchBrowser": true,
+          "enableLongRunningSqlStatements": true,
+          "enableSqlInformationDebugger": true,
+          "tenant": "default",
+          "dependencyPublishingOption": "Default",          
+          "schemaUpdateMode":"ForceSync"
+      },
+      {
+        "name": "POC REPORT",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "OnPrem",
+            "server": "http://10.168.168.45:8080/REPORT",
+            "serverInstance": "BCREPORT",
+            "port": 6087,
+            "authentication": "UserPassword",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": true,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "tenant": "default",
+            "dependencyPublishingOption": "Default",          
+            "schemaUpdateMode":"ForceSync"
+      }
+
+      
+    ]
+}

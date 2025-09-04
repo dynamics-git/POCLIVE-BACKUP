@@ -1,0 +1,491 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+      <rd:DataSourceID>0b3d71af-fbe7-4e5a-b7fa-b918f7fce104</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Textbox Name="Inspection_Datasheet_Header__No__">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=First(Fields!Inspection_Datasheet_Header__No__.Value, "DataSet_Result")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Inspection_Datasheet_Header__No__</rd:DefaultName>
+            <Top>0.68833in</Top>
+            <Left>1.18833in</Left>
+            <Height>0.25in</Height>
+            <Width>1.875in</Width>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox8">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>No :</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox8</rd:DefaultName>
+            <Top>0.68833in</Top>
+            <Left>0.17444in</Left>
+            <Height>0.25in</Height>
+            <Width>1in</Width>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Inspection_Datasheet_Header__Item_No__">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=First(Fields!Inspection_Datasheet_Header__Item_No__.Value, "DataSet_Result")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Inspection_Datasheet_Header__Item_No__</rd:DefaultName>
+            <Top>0.955in</Top>
+            <Left>1.18833in</Left>
+            <Height>0.25in</Height>
+            <Width>1.875in</Width>
+            <ZIndex>2</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Inspection_Datasheet_Header__Item_Description_">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=First(Fields!Inspection_Datasheet_Header__Item_Description_.Value, "DataSet_Result")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Inspection_Datasheet_Header__Item_Description_</rd:DefaultName>
+            <Top>1.205in</Top>
+            <Left>1.18833in</Left>
+            <Height>0.25in</Height>
+            <Width>1.875in</Width>
+            <ZIndex>3</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox11">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Item No :</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox11</rd:DefaultName>
+            <Top>0.96611in</Top>
+            <Left>0.17444in</Left>
+            <Height>0.25in</Height>
+            <Width>1in</Width>
+            <ZIndex>4</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox12">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Item Name :</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox11</rd:DefaultName>
+            <Top>1.23in</Top>
+            <Left>0.17444in</Left>
+            <Height>0.225in</Height>
+            <Width>1in</Width>
+            <ZIndex>5</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Inspection_Datasheet_Header_Quantity">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=First(Fields!Inspection_Datasheet_Header_Quantity.Value, "DataSet_Result")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Inspection_Datasheet_Header_Quantity</rd:DefaultName>
+            <Top>1.46889in</Top>
+            <Left>1.18833in</Left>
+            <Height>0.25in</Height>
+            <Width>1in</Width>
+            <ZIndex>6</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox13">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Quantity :</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox11</rd:DefaultName>
+            <Top>1.46889in</Top>
+            <Left>0.17444in</Left>
+            <Height>0.25in</Height>
+            <Width>0.98611in</Width>
+            <ZIndex>7</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox15">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Data Inspection Report </Value>
+                    <Style>
+                      <FontSize>12pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox15</rd:DefaultName>
+            <Top>0.23833in</Top>
+            <Left>2.19667in</Left>
+            <Height>0.25in</Height>
+            <Width>2.64167in</Width>
+            <ZIndex>8</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+        </ReportItems>
+        <Height>5.86667in</Height>
+        <Style />
+      </Body>
+      <Width>8.23333in</Width>
+      <Page>
+        <PageHeight>11.69in</PageHeight>
+        <PageWidth>8.27in</PageWidth>
+        <LeftMargin>0.5in</LeftMargin>
+        <RightMargin>0.5in</RightMargin>
+        <TopMargin>0.5in</TopMargin>
+        <BottomMargin>0.5in</BottomMargin>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="FORMAT_TODAY_0_4_">
+          <DataField>FORMAT_TODAY_0_4_</DataField>
+        </Field>
+        <Field Name="COMPANYNAME">
+          <DataField>COMPANYNAME</DataField>
+        </Field>
+        <Field Name="CurrReport_PAGENO">
+          <DataField>CurrReport_PAGENO</DataField>
+        </Field>
+        <Field Name="USERID">
+          <DataField>USERID</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__No__">
+          <DataField>Inspection_Datasheet_Header__No__</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Created_Date_">
+          <DataField>Inspection_Datasheet_Header__Created_Date_</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Source_Type_">
+          <DataField>Inspection_Datasheet_Header__Source_Type_</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Item_No__">
+          <DataField>Inspection_Datasheet_Header__Item_No__</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Item_Description_">
+          <DataField>Inspection_Datasheet_Header__Item_Description_</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header_Quantity">
+          <DataField>Inspection_Datasheet_Header_Quantity</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header_QuantityFormat">
+          <DataField>Inspection_Datasheet_Header_QuantityFormat</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Rework_Reference_No__">
+          <DataField>Inspection_Datasheet_Header__Rework_Reference_No__</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Vendor_No__">
+          <DataField>Inspection_Datasheet_Header__Vendor_No__</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Vendor_Name_">
+          <DataField>Inspection_Datasheet_Header__Vendor_Name_</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Order_No__">
+          <DataField>Inspection_Datasheet_Header__Order_No__</DataField>
+        </Field>
+        <Field Name="OrderLineNO">
+          <DataField>OrderLineNO</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Prod__Order_No__">
+          <DataField>Inspection_Datasheet_Header__Prod__Order_No__</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Routing_No__">
+          <DataField>Inspection_Datasheet_Header__Routing_No__</DataField>
+        </Field>
+        <Field Name="Operation_No__________Operation_Description_">
+          <DataField>Operation_No__________Operation_Description_</DataField>
+        </Field>
+        <Field Name="Sl_No__">
+          <DataField>Sl_No__</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Created_By_">
+          <DataField>Inspection_Datasheet_Header__Created_By_</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Created_Date__Control1000000017">
+          <DataField>Inspection_Datasheet_Header__Created_Date__Control1000000017</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Posted_Date_">
+          <DataField>Inspection_Datasheet_Header__Posted_Date_</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Posted_By_">
+          <DataField>Inspection_Datasheet_Header__Posted_By_</DataField>
+        </Field>
+        <Field Name="Daily_Inspection_Datasheet_HeaderCaption">
+          <DataField>Daily_Inspection_Datasheet_HeaderCaption</DataField>
+        </Field>
+        <Field Name="CurrReport_PAGENOCaption">
+          <DataField>CurrReport_PAGENOCaption</DataField>
+        </Field>
+        <Field Name="Material_Receipt___Inspection_ReportCaption">
+          <DataField>Material_Receipt___Inspection_ReportCaption</DataField>
+        </Field>
+        <Field Name="IDS_No_Caption">
+          <DataField>IDS_No_Caption</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Created_Date_Caption">
+          <DataField>Inspection_Datasheet_Header__Created_Date_Caption</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Source_Type_Caption">
+          <DataField>Inspection_Datasheet_Header__Source_Type_Caption</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Item_No__Caption">
+          <DataField>Inspection_Datasheet_Header__Item_No__Caption</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Item_Description_Caption">
+          <DataField>Inspection_Datasheet_Header__Item_Description_Caption</DataField>
+        </Field>
+        <Field Name="Qty_Caption">
+          <DataField>Qty_Caption</DataField>
+        </Field>
+        <Field Name="Rework_Ref__No_Caption">
+          <DataField>Rework_Ref__No_Caption</DataField>
+        </Field>
+        <Field Name="Vendor_No_____NameCaption">
+          <DataField>Vendor_No_____NameCaption</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Order_No__Caption">
+          <DataField>Inspection_Datasheet_Header__Order_No__Caption</DataField>
+        </Field>
+        <Field Name="Line_NoCaption">
+          <DataField>Line_NoCaption</DataField>
+        </Field>
+        <Field Name="Routing_No___Opr_No__DescCaption">
+          <DataField>Routing_No___Opr_No__DescCaption</DataField>
+        </Field>
+        <Field Name="Sl_No_Caption">
+          <DataField>Sl_No_Caption</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Created_By_Caption">
+          <DataField>Inspection_Datasheet_Header__Created_By_Caption</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Created_Date__Control1000000017Caption">
+          <DataField>Inspection_Datasheet_Header__Created_Date__Control1000000017Caption</DataField>
+        </Field>
+        <Field Name="Stores_InchargeCaption">
+          <DataField>Stores_InchargeCaption</DataField>
+        </Field>
+        <Field Name="DateCaption">
+          <DataField>DateCaption</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Posted_Date_Caption">
+          <DataField>Inspection_Datasheet_Header__Posted_Date_Caption</DataField>
+        </Field>
+        <Field Name="Inspection_Datasheet_Header__Posted_By_Caption">
+          <DataField>Inspection_Datasheet_Header__Posted_By_Caption</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

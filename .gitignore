@@ -1,0 +1,16 @@
+*.app
+#Rapid Application Development File
+rad.json
+#Translation Base-file
+*.g.xlf
+#License-files
+*.bclicense
+*.flf
+#Test results file
+TestResults.xml
+#Translation files
+*.xlf
+*.lcg
+#Build files
+*.al.bak
+.codegpt

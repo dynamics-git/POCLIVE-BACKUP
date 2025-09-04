@@ -1,0 +1,35 @@
+{
+    "id": "efe648e0-0ce3-4a25-809c-c0122129b0cb",
+    "name": "QC_BC20",
+    "publisher": "TecSA",
+    "version": "1.0.1.7",
+    "brief": "",
+    "description": "",
+    "privacyStatement": "",
+    "EULA": "",
+    "help": "",
+    "url": "",
+    "logo": "",
+    "dependencies": [
+        {
+            "id": "e8faeaed-99d1-4d26-84fa-35bbd08cf6c4",
+            "name": "E-Invoice",
+            "publisher": "Tecsa Software",
+            "version": "1.0.0.0"
+          }
+    ],
+    "screenshots": [],
+    "platform": "1.0.0.0",
+    "application": "24.0.0.0",
+    "idRanges": [{
+        "from": 50000,
+        "to": 69999
+    }],
+    "resourceExposurePolicy": {
+        "allowDebugging": false,
+        "allowDownloadingSource": false,
+        "includeSourceInSymbolFile": false
+    },
+    "runtime": "13.0",
+    "target": "OnPrem"
+}

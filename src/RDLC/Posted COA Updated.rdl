@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompName">
+          <DataField>CompName</DataField>
+        </Field>
+        <Field Name="Inspection_Data_Sheet_No_">
+          <DataField>Inspection_Data_Sheet_No_</DataField>
+        </Field>
+        <Field Name="No_">
+          <DataField>No_</DataField>
+        </Field>
+        <Field Name="Product">
+          <DataField>Product</DataField>
+        </Field>
+        <Field Name="Contract_No">
+          <DataField>Contract_No</DataField>
+        </Field>
+        <Field Name="Vessel_Name">
+          <DataField>Vessel_Name</DataField>
+        </Field>
+        <Field Name="ETD">
+          <DataField>ETD</DataField>
+        </Field>
+        <Field Name="Manufacturing_Date">
+          <DataField>Manufacturing_Date</DataField>
+        </Field>
+        <Field Name="Re_test_Date">
+          <DataField>Re_test_Date</DataField>
+        </Field>
+        <Field Name="Description">
+          <DataField>Description</DataField>
+        </Field>
+        <Field Name="CoaWithoutSpec">
+          <DataField>CoaWithoutSpec</DataField>
+        </Field>
+        <Field Name="SampleHeading">
+          <DataField>SampleHeading</DataField>
+        </Field>
+        <Field Name="CoawithTest">
+          <DataField>CoawithTest</DataField>
+        </Field>
+        <Field Name="Container_No">
+          <DataField>Container_No</DataField>
+        </Field>
+        <Field Name="Quantity_Loaded">
+          <DataField>Quantity_Loaded</DataField>
+        </Field>
+        <Field Name="Quantity_LoadedFormat">
+          <DataField>Quantity_LoadedFormat</DataField>
+        </Field>
+        <Field Name="CoawithoutContainer">
+          <DataField>CoawithoutContainer</DataField>
+        </Field>
+        <Field Name="Sales_Order_No_">
+          <DataField>Sales_Order_No_</DataField>
+        </Field>
+        <Field Name="Vehicle_No">
+          <DataField>Vehicle_No</DataField>
+        </Field>
+        <Field Name="Isotank">
+          <DataField>Isotank</DataField>
+        </Field>
+        <Field Name="ExterDocNo">
+          <DataField>ExterDocNo</DataField>
+        </Field>
+        <Field Name="Approved_by">
+          <DataField>Approved_by</DataField>
+        </Field>
+        <Field Name="Expiry_Date">
+          <DataField>Expiry_Date</DataField>
+        </Field>
+        <Field Name="CustomerName">
+          <DataField>CustomerName</DataField>
+        </Field>
+        <Field Name="CustAdd1">
+          <DataField>CustAdd1</DataField>
+        </Field>
+        <Field Name="CustAdd2">
+          <DataField>CustAdd2</DataField>
+        </Field>
+        <Field Name="CustCity">
+          <DataField>CustCity</DataField>
+        </Field>
+        <Field Name="CustPost">
+          <DataField>CustPost</DataField>
+        </Field>
+        <Field Name="CustCountry">
+          <DataField>CustCountry</DataField>
+        </Field>
+        <Field Name="ReTestBool">
+          <DataField>ReTestBool</DataField>
+        </Field>
+        <Field Name="ExpBool">
+          <DataField>ExpBool</DataField>
+        </Field>
+        <Field Name="DescriptionBool">
+          <DataField>DescriptionBool</DataField>
+        </Field>
+        <Field Name="CustCont">
+          <DataField>CustCont</DataField>
+        </Field>
+        <Field Name="CustPhone">
+          <DataField>CustPhone</DataField>
+        </Field>
+        <Field Name="CustFax">
+          <DataField>CustFax</DataField>
+        </Field>
+        <Field Name="CustEmail">
+          <DataField>CustEmail</DataField>
+        </Field>
+        <Field Name="Blanket_Sales_Order_No">
+          <DataField>Blanket_Sales_Order_No</DataField>
+        </Field>
+        <Field Name="Contact_Person">
+          <DataField>Contact_Person</DataField>
+        </Field>
+        <Field Name="IsotankBool">
+          <DataField>IsotankBool</DataField>
+        </Field>
+        <Field Name="Container">
+          <DataField>Container</DataField>
+        </Field>
+        <Field Name="ManufactName">
+          <DataField>ManufactName</DataField>
+        </Field>
+        <Field Name="Dash">
+          <DataField>Dash</DataField>
+        </Field>
+        <Field Name="DateHeading">
+          <DataField>DateHeading</DataField>
+        </Field>
+        <Field Name="Batch_No_2">
+          <DataField>Batch_No_2</DataField>
+        </Field>
+        <Field Name="Batch_Quantity">
+          <DataField>Batch_Quantity</DataField>
+        </Field>
+        <Field Name="Batch_QuantityFormat">
+          <DataField>Batch_QuantityFormat</DataField>
+        </Field>
+        <Field Name="Batch_UOM">
+          <DataField>Batch_UOM</DataField>
+        </Field>
+        <Field Name="Document_No_">
+          <DataField>Document_No_</DataField>
+        </Field>
+        <Field Name="Line_No_">
+          <DataField>Line_No_</DataField>
+        </Field>
+        <Field Name="LineDescription">
+          <DataField>LineDescription</DataField>
+        </Field>
+        <Field Name="QC_Test_Method">
+          <DataField>QC_Test_Method</DataField>
+        </Field>
+        <Field Name="Normal_Value__Text_">
+          <DataField>Normal_Value__Text_</DataField>
+        </Field>
+        <Field Name="Character_Type">
+          <DataField>Character_Type</DataField>
+        </Field>
+        <Field Name="Quantity2">
+          <DataField>Quantity2</DataField>
+        </Field>
+        <Field Name="Quantity2Format">
+          <DataField>Quantity2Format</DataField>
+        </Field>
+        <Field Name="Unit_of_Measure_Code2">
+          <DataField>Unit_of_Measure_Code2</DataField>
+        </Field>
+        <Field Name="Batch_No_">
+          <DataField>Batch_No_</DataField>
+        </Field>
+        <Field Name="Quantity">
+          <DataField>Quantity</DataField>
+        </Field>
+        <Field Name="QuantityFormat">
+          <DataField>QuantityFormat</DataField>
+        </Field>
+        <Field Name="Unit_of_Measure_Code">
+          <DataField>Unit_of_Measure_Code</DataField>
+        </Field>
+        <Field Name="Max__Value__Num_">
+          <DataField>Max__Value__Num_</DataField>
+        </Field>
+        <Field Name="Max__Value__Num_Format">
+          <DataField>Max__Value__Num_Format</DataField>
+        </Field>
+        <Field Name="Min__Value__Num_">
+          <DataField>Min__Value__Num_</DataField>
+        </Field>
+        <Field Name="Min__Value__Num_Format">
+          <DataField>Min__Value__Num_Format</DataField>
+        </Field>
+        <Field Name="Actual_Value__Num_">
+          <DataField>Actual_Value__Num_</DataField>
+        </Field>
+        <Field Name="Actual_Value__Num_Format">
+          <DataField>Actual_Value__Num_Format</DataField>
+        </Field>
+        <Field Name="Actual__Value__Text_">
+          <DataField>Actual__Value__Text_</DataField>
+        </Field>
+        <Field Name="Specificationtext">
+          <DataField>Specificationtext</DataField>
+        </Field>
+        <Field Name="ActualValue">
+          <DataField>ActualValue</DataField>
+        </Field>
+        <Field Name="Marking_No_">
+          <DataField>Marking_No_</DataField>
+        </Field>
+        <Field Name="Detail">
+          <DataField>Detail</DataField>
+        </Field>
+        <Field Name="Detail_Value">
+          <DataField>Detail_Value</DataField>
+        </Field>
+        <Field Name="Details">
+          <DataField>Details</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

@@ -1,0 +1,619 @@
+report 50809 "Posted COA-QC"
+{
+    Caption = 'Posted COA-QC';
+    PreviewMode = PrintLayout;
+    ApplicationArea = All;
+    UsageCategory = ReportsAndAnalysis;
+    DefaultLayout = RDLC;
+    RDLCLayout = './src/RDLC/Posted COA Updated.rdl';
+
+
+    dataset
+    {
+
+        dataitem("Posted Inspect DatasheetHeader"; "Posted Inspect DatasheetHeader")
+        {
+            RequestFilterFields = "No.";
+            DataItemTableView = SORTING("No.");
+            column(CompName; CompName)
+            {
+
+            }
+            column(Inspection_Data_Sheet_No_; "Inspection Data Sheet No.")
+            {
+
+            }
+            column(No_; "No.")
+            {
+
+            }
+            column(Product; "Item Description")
+            {
+
+            }
+            // column(Quantity; Quantity)
+            // {
+
+            // }
+            column(Contract_No; "Sales Order No.")
+            {
+
+            }
+            column(Vessel_Name; VesselName)
+            {
+
+            }
+            column(ETD; ETD)
+            {
+
+            }
+            column(Manufacturing_Date; "Manufacturing Date")
+            {
+
+            }
+            column(Re_test_Date; "Re-test Date")
+            {
+
+            }
+            column(Description; Description)
+            {
+
+            }
+            // tmy adarsh 22-06-24
+
+            column(CoaWithoutSpec; CoaWithoutSpec)
+            {
+
+            }
+            column(SampleHeading; SampleHeading)
+            {
+
+            }
+            column(CoawithTest; CoawithTest)
+            {
+
+            }
+            column(Container_No; "ContNo")
+            {
+
+            }
+            // column(Batch_No_; "Batch No.")
+            // {
+
+            // }
+            column(Quantity_Loaded; "Quantity Loaded")
+            {
+
+            }
+            column(CoawithoutContainer; CoawithoutContainer)
+            {
+
+            }
+            column(Sales_Order_No_; "Sales Order No.")
+            {
+
+            }
+            column(Vehicle_No; "VehNew")
+            {
+
+            }
+            column(Isotank; Iso)
+            {
+
+            }
+            column(ExterDocNo; ExterDocNo)
+            {
+
+            }
+            // column(Unit_of_Measure_Code; "Unit of Measure Code")
+            // {
+
+            // }
+
+            column(Approved_by; "Approved by")
+            {
+
+            }
+
+            column(Expiry_Date; "Expiry Date")
+            {
+
+            }
+
+            //                CustAdd1
+            //    CustCity
+            //    CustPost
+            // CustCountry
+            column(CustomerName; CustomerName)
+            {
+
+            }
+            column(CustAdd1; CustAdd1)
+            {
+
+            }
+            column(CustAdd2; CustAdd2) { }
+            column(CustCity; CustCity) { }
+            column(CustPost; CustPost) { }
+            column(CustCountry; CustCountry) { }
+            // tmy adarsh 22-06-24
+
+            column(ReTestBool; ReTestBool)
+            {
+
+            }
+            column(ExpBool; ExpBool)
+            {
+
+            }
+            column(DescriptionBool; DescriptionBool)
+            {
+
+            }
+            column(CustCont; CustCont)
+            {
+
+            }
+            column(CustPhone; CustPhone)
+            {
+
+            }
+            column(CustFax; CustFax)
+            {
+
+            }
+            column(CustEmail; CustEmail)
+            {
+
+            }
+            column(Blanket_Sales_Order_No; "Blanket Sales Order No")
+            {
+
+            }
+            column(Contact_Person; "Contact Person")
+            {
+
+            }
+            column(IsotankBool; Isotank)
+            {
+
+            }
+            column(Container; Container)
+            {
+
+            }
+            column(ManufactName; ManufactName)
+            {
+
+            }
+            column(Dash; Dash)
+            {
+
+            }
+            column(DateHeading; DateHeading)
+            {
+
+            }
+
+            dataitem("Posted Add Batch No Table"; "Posted Add Batch No Table")
+            {
+                DataItemLink = "Document No." = field("No.");
+                DataItemTableView = sorting("Document No.", "Line No.");
+
+                // column(Batch_No_2; BatchNo)
+                // {
+
+                // }
+                column(Batch_No_2; "Batch No.")
+                {
+
+                }
+                column(Batch_Quantity; "Batch Quantity")
+                {
+
+                }
+
+                column(Batch_UOM; "Batch UOM")
+                {
+
+                }
+
+                dataitem("Posted Inspect Datasheet Line"; "Posted Inspect Datasheet Line")
+                {
+                    // DataItemLinkReference = "Inspection Datasheet Header";
+                    DataItemLink = "Document No." = field("Posted Inspection No.");
+                    DataItemTableView = sorting("Document No.", "Line No.") where("Character Type" = filter('Standard' | 'Heading')); //Begin
+
+                    column(Document_No_;
+                    "Document No.")
+                    {
+
+                    }
+                    column(Line_No_; "Line No.") { }
+                    column(LineDescription; Description)
+                    {
+
+                    }
+                    column(QC_Test_Method; "Test Method")
+                    {
+
+                    }
+                    column(Normal_Value__Text_; "Normal Value (Text)")
+                    {
+
+                    }
+                    column(Character_Type; "Character Type")
+                    {
+
+                    }
+                    column(Quantity2; Quantity)
+                    {
+
+                    }
+                    column(Unit_of_Measure_Code2; "Unit of Measure Code")
+                    {
+
+                    }
+                    column(Batch_No_; BatchNo)
+                    {
+
+                    }
+                    column(Quantity; Quantity)
+                    {
+
+                    }
+                    column(Unit_of_Measure_Code; "Unit of Measure Code")
+                    {
+
+                    }
+
+
+                    // column(Unit_of_Measure_Code;"Unit of Measure Code"){
+
+                    // }
+                    column(Max__Value__Num_; "Max. Value (Num)")
+                    {
+
+                    }
+                    column(Min__Value__Num_; "Min. Value (Num)")
+                    {
+
+                    }
+                    column(Actual_Value__Num_; "Actual Value (Num)")
+                    {
+
+                    }
+                    column(Actual__Value__Text_; "Actual  Value (Text)")
+                    {
+
+                    }
+                    column(Specificationtext; Specificationtext) { }
+                    column(ActualValue; ActualValue) { }
+
+                    trigger OnAfterGetRecord()
+                    var
+                        AddBatch: Record "Add Batch No Table";
+                    begin
+
+                        Clear(BatchNo);
+                        // Clear(VehicleEq);
+                        Clear(PrevTick);
+                        clear(PrevVeh);
+                        Clear(Specificationtext);
+                        Clear(ActualValue);
+                        if ("Max. Value (Num)" <> 0) AND ("Min. Value (Num)" <> 0) then
+                            Specificationtext := Format("Min. Value (Num)") + ' - ' + Format("Max. Value (Num)")
+                        else begin
+                            if ("Min. Value (Num)" <> 0) then
+                                Specificationtext := Format("Min. Value (Num)") + ' ' + "Normal Value (Text)";
+                            if ("Max. Value (Num)" <> 0) then
+                                Specificationtext := Format("Max. Value (Num)") + ' ' + "Normal Value (Text)";
+                        end;
+                        if "Actual Value (Num)" <> 0 then
+                            ActualValue := Format("Actual Value (Num)");
+
+                        if "Actual  Value (Text)" <> '' then
+                            if ActualValue = '' then
+                                ActualValue := "Actual  Value (Text)"
+                            else
+                                ActualValue += ' ' + "Actual  Value (Text)";
+
+                        AddBatch.Reset();
+                        AddBatch.SetRange("Posted Inspection No.", "Document No.");
+                        if AddBatch.FindFirst() then begin
+                            repeat
+                                if PrevTick <> AddBatch."Batch No." then begin
+                                    if BatchNo = '' then
+                                        BatchNo := AddBatch."Batch No."
+                                    else
+                                        BatchNo := BatchNo + '     ' + AddBatch."Batch No.";
+                                end;
+
+                                if PrevTick = AddBatch."Batch No." then begin
+                                    if BatchNo = '' then
+                                        BatchNo := AddBatch."Batch No."
+                                    else
+                                        BatchNo := BatchNo + '     ' + AddBatch."Batch No.";
+                                end;
+                                PrevTick := AddBatch."Batch No.";
+                            // PrevVeh := AddBatch."Vehicle/Equipment No.";
+                            until AddBatch.Next() = 0;
+                        end;
+                    end;
+                }
+
+                trigger OnAfterGetRecord()
+                var
+
+                    AddBatch: Record "Posted Inspect Datasheet Line";
+
+                begin
+                    Clear(BatchNo);
+                    // Clear(VehicleEq);
+                    Clear(PrevTick);
+                    clear(PrevVeh);
+                    AddBatch.Reset();
+                    AddBatch.SetRange("Document No.", "Posted Inspection No.");
+                    if AddBatch.FindFirst() then begin
+                        repeat
+                            if PrevTick <> AddBatch."Batch No." then begin
+                                if BatchNo = '' then
+                                    BatchNo := AddBatch."Batch No."
+                                else
+                                    BatchNo := BatchNo + '     ' + AddBatch."Batch No.";
+                            end;
+
+                            if PrevTick = AddBatch."Batch No." then begin
+                                if BatchNo = '' then
+                                    BatchNo := AddBatch."Batch No."
+                                else
+                                    BatchNo := BatchNo + '     ' + AddBatch."Batch No.";
+                            end;
+                            PrevTick := AddBatch."Batch No.";
+                        // PrevVeh := AddBatch."Vehicle/Equipment No.";
+                        until AddBatch.Next() = 0;
+                    end;
+                end;
+
+            }
+            // dataitem("Marking Line_POC-Sales"; "Marking Line_POC-Sales")
+            dataitem("POC Marking Line"; "POC Marking Line") // tmy // Adarsh / 4-3-25//data need to flow from new table 
+            {
+                DataItemLink = "No." = field("Sales Order No.");
+
+                column(Marking_No_; "Marking No.")
+                {
+
+                }
+                column(Detail; Detail)
+                {
+
+                }
+                column(Detail_Value; Value)
+                {
+
+                }
+
+            }
+
+            dataitem("Description of Goods"; "Description of Goods")
+            {
+                DataItemLink = "Call off ID" = field("Sales Call-Off ID ");
+
+                column(Details; Details)
+                {
+
+                }
+            }
+
+
+
+
+            // tmy adarsh 22-06-24
+
+            trigger OnAfterGetRecord()
+            var
+                SalesOrder: Record "Sales Header";
+                customer: Record Customer;
+                "Country/region": Record "Country/Region";
+                Contact: Record Contact;
+                Company: Record "Company Information";
+            begin
+                DateHeading := WorkDate();
+                Dash := '-';
+                if Company.FindFirst() then begin
+                    ManufactName := Company.Name;
+                end;
+
+                if "Description of Good" = true then begin
+                    DescriptionBool := "Description of Good";
+                end;
+
+                if "Re-test Date" = '' then
+                    ReTestBool := true;
+                if "Expiry Date" = '' then
+                    ExpBool := true;
+                // if "Sales Order No." = '' then Error('Sales Order No cannot be Blank');
+
+                //   CustomerName := customer.Name;
+                //     CustAdd1 := customer."Address 2";
+                //     CustCity := customer.city;
+                //     CustPost := customer."Post Code";
+                //     CustPhone := customer."Phone No.";
+                //     CustFax := customer."Fax No.";
+                //     CustEmail := customer."E-Mail";
+
+                customer.Reset();
+                customer.SetRange("No.", "Customer No.");
+                if customer.FindFirst() then begin
+                    CustomerName := customer.Name;
+                    CustAdd1 := customer."Address 2";
+                    CustCity := customer.city;
+                    CustPost := customer."Post Code";
+                    CustPhone := customer."Phone No.";
+                    CustFax := customer."Fax No.";
+                    CustEmail := customer."E-Mail";
+                end;
+                //  Contact.SetRange("No.", customer.Contact);
+                //     if Contact.FindFirst() then begin
+                //         CustCont := Contact.Name;
+                //     end;
+                SalesOrder.Reset();
+                SalesOrder.SetRange("No.", "Sales Order No.");
+                if SalesOrder.FindFirst() then begin
+                    ExterDocNo := SalesOrder."External Document No.";
+
+                    // customer.Reset();
+                    // customer.SetRange("No.", SalesOrder."Sell-to Customer No.");
+                    // if customer.FindFirst() then
+                    //     Contact.Reset();
+                    // Contact.SetRange("No.", customer.Contact);
+                    // if Contact.FindFirst() then begin
+                    //     CustCont := Contact.Name;
+                    // end;
+
+                    "Country/region".Reset();
+                    "Country/region".SetRange(Code, customer."Country/Region Code");
+                    if "Country/region".FindFirst() then
+                        CustCountry := "Country/region".Name;
+                end;
+                if Vessel = true then
+                    VesselName := "Vessel Name";
+                if Isotank = true then
+                    Iso := "Isotank No.";
+                if Container = true then
+                    ContNo := "Container No";
+                if Vehicle = true then VehNew := "Vehicle No";
+                CoaWithoutSpec := 0;
+                CoawithTest := 0;
+                CoawithoutContainer := 0;
+                if "Description of Good" = true then
+                    SampleHeading := 'CERTIFICATE OF QUALITY'
+                else
+                    SampleHeading := 'CERTIFICATE OF ANALYSIS';
+
+                if "COA without Spec" = true then
+                    CoaWithoutSpec += 1;
+
+                if "COA with Test Method" = true then
+                    CoawithTest += 1;
+
+                if "COA without Container No" = true then
+                    CoawithoutContainer += 1;
+
+            end;
+
+            // tmy adarsh 22-06-24
+
+
+            // trigger OnAfterGetRecord()
+            // var
+            //     InspectDataheader: Record "Inspection Datasheet Header";
+            //     compinfo: Record "Company Information";
+            // begin
+            //     InspectDataheader.Reset();
+            //     InspectDataheader.SetRange("No.", "No.");
+            //     if InspectDataheader.FindFirst() then begin
+            //         repeat
+            //             Product := InspectDataheader."Item Description";
+            //             Qty := InspectDataheader.Quantity;
+            //             Contract := InspectDataheader."Container No";
+            //             Vessel := InspectDataheader."Vessel Name";
+            //             ManuFactDate := InspectDataheader."Manufacturing Date";
+            //             ReTest := InspectDataheader."Re-test Date";
+            //             ETDNew := InspectDataheader.ETD;
+
+            //         until InspectDataheader.Next() = 0;
+            //     end;
+            //     compinfo.get();
+            //     CompName := compinfo.Name;
+            // end;
+
+
+        }
+    }
+
+    requestpage
+    {
+        AboutTitle = 'Teaching tip title';
+        AboutText = 'Teaching tip content';
+        layout
+        {
+            area(Content)
+            {
+                group(GroupName)
+                {
+                    field("Description of Goods"; "Description of Good")
+                    {
+                        ApplicationArea = All;
+                        Caption = 'Description of Goods';
+
+                    }
+                }
+            }
+        }
+
+        actions
+        {
+            area(processing)
+            {
+                action(LayoutName)
+                {
+                    ApplicationArea = All;
+
+                }
+            }
+        }
+    }
+
+
+    var
+        DateHeading: Date;
+        Dash: Text;
+        PrevTick: text[50];
+
+        PrevVeh: text[50];
+        BatchNo: text[2048];
+        ManufactName: text[100];
+        CustPhone: text[100];
+        CustFax: text[100];
+        CustEmail: text[100];
+        CustCont: text[100];
+        DescriptionBool: Boolean;
+        "Description of Good": Boolean;
+        ReTestBool: Boolean;
+        ExpBool: Boolean;
+        VehNew: code[20];
+        Iso: Code[20];
+        ContNo: code[20];
+
+        VesselName: Text[100];
+        ExterDocNo: Code[100];
+
+        CustomerName: Text[100];
+        CustAdd1: Text[100];
+        CustAdd2: Text[50];
+        CustCity: Text[30];
+        CustPost: Code[20];
+        CustCountry: text[50];
+        CoawithoutContainer: Integer;
+        CoawithTest: Integer;
+        CoaWithoutSpec: Integer;
+        SampleHeading: text;
+        myInt: Integer;
+        QcDesc: Text[100];
+        QcMax: Decimal;
+        QcMin: Decimal;
+        QcMethod: Text[50];
+        CompName: text[100];
+
+        Product: text[50];
+        Qty: Integer;
+        Contract: code[50];
+        Vessel: Text[50];
+        ManuFactDate: Date;
+        ReTest: text[30];
+        ETDNew: code[20];
+        Specificationtext: Text;
+        ActualValue: Text;
+}
